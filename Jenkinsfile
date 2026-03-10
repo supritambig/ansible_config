@@ -5,6 +5,7 @@ pipeline {
 
         stage('Clone Repository') {
             steps {
+                git credentialsId: 'github-token',
                 git 'https://github.com/supritambig/ansible-jenkins-nginx.git'
             }
         }
